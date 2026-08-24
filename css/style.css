@@ -1,0 +1,63 @@
+#fondo{
+position: absolute;
+width: 1280px;
+height: 720px;
+background-image: url(../img/fondo.png);
+top: 0px;
+left: 0px;
+}
+
+#chasis{
+position: absolute;
+width: 353px;
+height: 409px;
+background-image: url(../img/chasis.png);
+top: 250px;
+left: 200px;
+}
+
+#llanta1{
+position: absolute;
+width: 110px;
+height: 110px;
+background-image: url(../img/llanta.png);
+top: 610px;
+left: 200px;
+}
+
+#llanta2{
+position: absolute;
+width: 110px;
+height: 110px;
+background-image: url(../img/llanta.png);
+top: 610px;
+left: 275px;
+}
+
+#llanta3{
+position: absolute;
+width: 110px;
+height: 110px;
+background-image: url(../img/llanta.png);
+top: 610px;
+left: 415px;
+}
+
+#gancho{
+position: absolute;
+width: 256px;
+height: 506px;
+background-image: url(../img/gancho.png);
+top: 240px;
+left: 340px;
+}
+
+#butons{
+position: absolute;
+width: 1280px;
+height: 720px;
+top: 700 px;
+left: 300px;
+}
+
+
